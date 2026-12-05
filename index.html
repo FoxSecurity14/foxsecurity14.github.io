@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>FOX security: скачать для Android</title>
+<meta name="description" content="Скачайте браузер FOX security для Android: проверка сайтов на фишинг и вредоносные страницы, защита от майнеров, рекламы и трекеров.">
+<style>
+:root{--fg:#fff;--dim:rgba(255,255,255,.62);--line:rgba(255,255,255,.14);--halo:rgba(255,255,255,.16)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;background:#000;color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+body{min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:calc(26px + env(safe-area-inset-top,0px)) 20px calc(30px + env(safe-area-inset-bottom,0px));background:radial-gradient(90% 55% at 50% 0%,rgba(255,255,255,.09),transparent 70%),#000}
+main{width:100%;max-width:460px;text-align:center}
+.fox{position:relative;width:min(78vw,340px);margin:6px auto 0}
+.fox::before{content:"";position:absolute;left:50%;top:58%;width:96%;height:70%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,var(--halo),transparent 72%)}
+.fox img{position:relative;display:block;width:100%;height:auto}
+h1{margin:6px 0 4px;font-size:30px;letter-spacing:.02em}
+.sub{margin:0 auto;max-width:360px;color:var(--dim);font-size:16px;line-height:1.5}
+.btns{display:flex;flex-direction:column;gap:12px;margin:26px 0 8px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:14px 18px;border-radius:18px;font-weight:800;font-size:18px;color:#000;text-decoration:none;border:1px solid rgba(255,255,255,.7);background:radial-gradient(120% 150% at 12% -10%,rgba(255,255,255,.9),rgba(255,255,255,0) 50%),linear-gradient(160deg,rgba(255,255,255,.97),rgba(255,255,255,.74));box-shadow:inset 0 1px 1px #fff,inset 0 -2px 6px rgba(0,0,0,.16),0 10px 30px rgba(255,255,255,.12);transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.btn:active{transform:scale(.95)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn.g{color:#fff;font-weight:700;font-size:16px;min-height:50px;border:1px solid rgba(255,255,255,.28);background:radial-gradient(120% 150% at 12% -10%,rgba(255,255,255,.3),rgba(255,255,255,0) 50%),linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,.03));-webkit-backdrop-filter:blur(16px) saturate(190%);backdrop-filter:blur(16px) saturate(190%);box-shadow:inset 0 1px 1px rgba(255,255,255,.5),inset 0 -1px 1px rgba(255,255,255,.1),0 8px 22px rgba(0,0,0,.45)}
+.meta{color:var(--dim);font-size:14px;min-height:20px}
+.card{margin:26px 0 0;padding:18px;border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.04);text-align:left}
+.card h2{margin:0 0 12px;font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--dim)}
+ol{margin:0;padding:0;list-style:none;counter-reset:s}
+li{counter-increment:s;display:flex;gap:12px;align-items:flex-start;padding:9px 0;line-height:1.45;font-size:16px}
+li+li{border-top:1px solid var(--line)}
+li::before{content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;background:#fff;color:#000;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.feat{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.feat li{padding:0;border:0;font-size:15px;color:var(--dim)}
+.feat li::before{content:"\2713";background:none;color:#fff;width:auto;height:auto;font-size:16px;margin-top:0}
+.note{margin:14px 2px 0;color:var(--dim);font-size:13px;line-height:1.5}
+#ios{display:none;margin:18px 0 0;padding:14px;border:1px solid var(--line);border-radius:14px;color:var(--dim);font-size:14px;line-height:1.5}
+footer{margin-top:26px;color:rgba(255,255,255,.4);font-size:12px;text-align:center}
+</style>
+</head>
+<body>
+<main>
+  <div class="fox"><img src="fox.gif" alt="FOX security" width="512" height="341"></div>
+  <h1>FOX security</h1>
+  <p class="sub">Браузер, который проверяет сайты на фишинг, вредоносные страницы и майнеры и режет рекламу и трекеры.</p>
+
+  <div class="btns">
+    <a class="btn" id="dl" href="fox-security.apk" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>
+      Скачать для Android
+    </a>
+    <a class="btn g" id="tg" href="#" hidden>Мы в Telegram</a>
+  </div>
+  <div class="meta" id="meta"></div>
+  <div id="ios">Файл APK работает только на Android. На iPhone откройте эту ссылку в браузере: <a id="web" href="#" style="color:#fff">открыть FOX security</a>.</div>
+
+  <section class="card">
+    <h2>Как установить</h2>
+    <ol>
+      <li>Нажмите «Скачать для Android» и дождитесь загрузки файла.</li>
+      <li>Откройте скачанный файл (в уведомлении или в папке «Загрузки»).</li>
+      <li>Если Android спросит про установку из неизвестного источника, разрешите её для вашего браузера и нажмите «Установить».</li>
+      <li>Готово: откройте FOX security с главного экрана.</li>
+    </ol>
+    <p class="note">Приложение не из Google Play, поэтому Android показывает это предупреждение для любых приложений из интернета. Разрешение можно сразу отключить после установки.</p>
+  </section>
+
+  <section class="card">
+    <h2>Что умеет</h2>
+    <ul class="feat">
+      <li>Проверяет адрес и код каждого сайта и предупреждает об опасных</li>
+      <li>Ищет скрытые майнеры, фальшивые «вирусы» и поддельные формы паролей</li>
+      <li>Блокирует рекламу и трекеры</li>
+      <li>Не отдаёт подозрительные файлы</li>
+    </ul>
+  </section>
+  <footer>FOX security <span id="ver"></span></footer>
+</main>
+<script>
+/* Настройки страницы. Меняйте только значения в кавычках. */
+var APK_FILE="fox-security.apk";          /* имя файла APK в этом же репозитории */
+var VERSION="";                           /* например "1.0" (можно оставить пустым) */
+var TG_LINK="";                           /* ссылка на Telegram-канал (пусто = кнопки не будет) */
+var WEB_LINK="https://fox-server-ntcw.onrender.com"; /* веб-версия для iPhone */
+
+var dl=document.getElementById("dl"),meta=document.getElementById("meta");
+dl.setAttribute("href",APK_FILE);
+if(VERSION)document.getElementById("ver").textContent="· версия "+VERSION;
+if(TG_LINK){var tg=document.getElementById("tg");tg.href=TG_LINK;tg.hidden=false}
+document.getElementById("web").href=WEB_LINK;
+if(/iPhone|iPad|iPod/i.test(navigator.userAgent)){document.getElementById("ios").style.display="block"}
+fetch(APK_FILE,{method:"HEAD"}).then(function(r){
+  if(!r.ok)throw 0;var n=+r.headers.get("content-length");
+  var parts=[];if(VERSION)parts.push("версия "+VERSION);
+  if(n)parts.push((n/1048576).toFixed(n<10485760?1:0).replace(".",",")+" МБ");
+  parts.push("для Android");meta.textContent=parts.join(" · ");
+}).catch(function(){meta.textContent=""});
+</script>
+</body>
+</html>
